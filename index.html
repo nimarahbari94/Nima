@@ -1,65 +1,180 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ماجراجویی ریاضی | جمع، تفریق، ضرب و تقسیم</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شهر رنگارنگ اعشار</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
-:root{--ink:#29324b;--muted:#77819a;--pink:#ff78a8;--purple:#8b78ed;--blue:#64b9ee;--yellow:#ffd76b;--mint:#74d9bd;--paper:#fffaf2;--card:#fff;--line:#f0e9df;--shadow:0 12px 30px #5d547018}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fff8ee,#f4f1ff 55%,#effaff);font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);min-height:100vh}button,input{font:inherit}button{border:0;cursor:pointer;transition:.18s}button:hover{transform:translateY(-2px)}.top{padding:17px 20px;background:#fff9;border-bottom:1px solid #fff;backdrop-filter:blur(8px)}.topin{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:17px;background:linear-gradient(135deg,var(--pink),var(--purple));display:grid;place-items:center;color:white;font-size:25px;font-weight:900;box-shadow:0 7px 15px #a18be544}.brand h1{font-size:19px;margin:0}.brand p{font-size:12px;color:var(--muted);margin:2px 0 0}.pill{background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 13px;font-size:12px;font-weight:700;color:#77708d}.wrap{max-width:1050px;margin:25px auto;padding:0 17px}.hero{background:linear-gradient(115deg,#ff9ab9,#9b8af5 58%,#75c9ef);border-radius:28px;padding:30px;color:white;position:relative;overflow:hidden;box-shadow:0 15px 32px #9d8de52b}.hero:after{content:'＋  ×  ÷  −';position:absolute;left:15px;bottom:-15px;font-size:62px;font-weight:900;color:#ffffff26;direction:ltr}.hero h2{font-size:clamp(26px,4vw,39px);margin:0 0 8px;line-height:1.5}.hero p{line-height:2;margin:0 0 18px;max-width:680px;color:#fff}.btn{padding:12px 19px;border-radius:14px;font-weight:800}.whitebtn{background:#fff;color:#755fc8}.primary{background:linear-gradient(120deg,#8878ed,#64b9ee);color:white;box-shadow:0 7px 16px #8878ed30}.soft{background:#f1efff;color:#6e60bd}.pink{background:#fff0f5;color:#c45d88}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}.op{background:#fff;border:2px solid #fff;border-radius:22px;padding:19px;box-shadow:var(--shadow);text-align:center}.op .symbol{width:65px;height:65px;margin:0 auto 10px;border-radius:22px;display:grid;place-items:center;font-size:36px;font-weight:900}.op h3{margin:5px 0;font-size:18px}.op p{font-size:12px;color:var(--muted);line-height:1.8;min-height:43px;margin:5px 0 14px}.op button{width:100%;padding:10px;border-radius:12px;font-weight:800}.op.add .symbol{background:#fff0c9;color:#c28b16}.op.sub .symbol{background:#e8f5ff;color:#3998d2}.op.mul .symbol{background:#f1eaff;color:#8b69d9}.op.div .symbol{background:#e5f9f1;color:#36a987}.panel{background:#fff;border:1px solid #fff;border-radius:24px;padding:23px;box-shadow:var(--shadow);margin-top:18px}.hidden{display:none!important}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}.head h2{margin:6px 0 0;font-size:22px}.lesson{font-size:16px;line-height:2.1}.lesson .example{background:#fff8e8;border:1px dashed #f0d58c;border-radius:17px;padding:15px;margin:15px 0}.bigmath{font-size:29px;font-weight:900;direction:ltr;unicode-bidi:isolate;text-align:center;color:#7868d1;padding:8px}.qtext{direction:ltr;unicode-bidi:isolate;text-align:center;white-space:nowrap}.mathline{direction:ltr;unicode-bidi:isolate;display:inline-block}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.level{border:2px solid transparent;border-radius:18px;padding:18px 10px;display:flex;flex-direction:column;gap:7px;align-items:center;min-height:105px}.level strong{font-size:17px}.level span{font-size:12px}.level.easy{background:#eaf9ef;color:#26834a;border-color:#ccefd7}.level.medium{background:#fff5dc;color:#a46b08;border-color:#f5e2a8}.level.hard{background:#f2edff;color:#7355bd;border-color:#ded3ff}.name-label{display:block;font-weight:800;margin:16px 0 8px}.namebox{padding:12px 14px;border:2px solid #eee8f6;border-radius:13px;width:min(100%,350px);outline:none}.quizhead{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.progress{height:10px;background:#f0edf7;border-radius:20px;overflow:hidden;margin:15px 0 20px}.progress div{height:100%;background:linear-gradient(90deg,var(--pink),var(--purple),var(--blue));width:0;transition:width .2s}.qbox{background:linear-gradient(135deg,#fff8ec,#f6f3ff);border:1px solid #f0e9fb;border-radius:22px;padding:24px;text-align:center;margin:12px 0 17px}.qsmall{font-size:13px;color:var(--muted);font-weight:700}.qtext{font-size:clamp(22px,4vw,31px);font-weight:900;margin:12px 0;color:#4d4774}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.answer{background:#fff;border:2px solid #eeeaf5;border-radius:16px;padding:15px;font-size:19px;font-weight:800;color:#4c5270;min-height:62px}.answer.chosen{border-color:#8d7ced;background:#f3f0ff;color:#6e5dc7}.answer:disabled{opacity:1}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:19px;flex-wrap:wrap}.nav button:disabled{opacity:.35;cursor:not-allowed;transform:none}.hint{font-size:12px;color:var(--muted);margin-top:12px}.score{background:linear-gradient(120deg,#ff9ab9,#8878ed);color:#fff;text-align:center;padding:22px;border-radius:20px}.score strong{display:block;font-size:44px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat{background:#faf8ff;border:1px solid var(--line);border-radius:15px;padding:14px;text-align:center}.stat strong{display:block;font-size:24px;color:#7567c7}.footer{text-align:center;color:#8990a4;font-size:12px;padding:25px 10px;line-height:2}.footer strong{color:#7868c9}
-@media(max-width:720px){.levels{grid-template-columns:1fr}.level{min-height:78px}.cards{grid-template-columns:repeat(2,1fr)}.panel{padding:17px}.answers{grid-template-columns:1fr}.hero{padding:24px}.topin{align-items:flex-start}.pill{font-size:10px}.op{padding:14px}.op .symbol{width:55px;height:55px}}
-</style></head><body>
-<header class="top"><div class="topin"><div class="brand"><div class="logo">✦</div><div><h1>ماجراجویی ریاضی</h1><p>چهار بازی فکری با عددها</p></div></div><span class="pill">یاد بگیر، تمرین کن، بدرخش!</span></div></header>
-<main class="wrap">
-<section id="home"><div class="hero"><h2>سلام قهرمان کوچولوی ریاضی! 🌈</h2><p>آماده‌ای با چهار عمل اصلی ریاضی بازی کنی؟ یکی از بازی‌ها را انتخاب کن، سطح دلخواهت را برگزین و با حل تمرین‌ها مهارتت را بیشتر کن.</p><button class="btn whitebtn" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">بزن بریم! 🚀</button></div>
-<div class="cards" id="games">
-<article class="op add"><div class="symbol">＋</div><h3>بازی جمع</h3><p>عددها را کنار هم بگذار و حاصل را پیدا کن.</p><button class="soft" onclick="openLesson('add')">شروع بازی</button></article>
-<article class="op sub"><div class="symbol">−</div><h3>بازی تفریق</h3><p>اختلاف عددها را پیدا کن و با دقت کم کن.</p><button class="soft" onclick="openLesson('sub')">شروع بازی</button></article>
-<article class="op mul"><div class="symbol">×</div><h3>بازی ضرب</h3><p>جمع‌های تکراری را سریع‌تر حساب کن.</p><button class="soft" onclick="openLesson('mul')">شروع بازی</button></article>
-<article class="op div"><div class="symbol">÷</div><h3>بازی تقسیم</h3><p>عددها را به قسمت‌های مساوی تقسیم کن.</p><button class="soft" onclick="openLesson('div')">شروع بازی</button></article>
-</div></section>
-<section class="panel hidden" id="lessonPage"><div class="head"><div><span class="pill" id="lessonPill">بازی</span><h2 id="lessonTitle"></h2></div><button class="btn pink" onclick="goHome()">خانه</button></div><div class="lesson" id="lessonContent"></div><div class="actions"><button class="btn primary" onclick="showSetup()">رفتن به آزمون ✨</button><button class="btn soft" onclick="goHome()">انتخاب بازی دیگر</button></div></section>
-<section class="panel hidden" id="setupPage"><div class="head"><div><span class="pill">آماده‌ای؟</span><h2>انتخاب سطح و نام بازیکن</h2></div><button class="btn pink" onclick="backLesson()">بازگشت</button></div><p>اول سطح مناسب خودت را انتخاب کن. می‌توانی از سطح آسان شروع کنی و کم‌کم پیشرفت کنی.</p><div class="levels"><button class="level easy" onclick="startQuiz('easy')"><strong>سطح آسان</strong><span>برای شروع و گرم کردن</span></button><button class="level medium" onclick="startQuiz('medium')"><strong>سطح متوسط</strong><span>برای تمرین بیشتر</span></button><button class="level hard" onclick="startQuiz('hard')"><strong>سطح پیشرفته</strong><span>برای به چالش کشیدن خودت</span></button></div><label class="name-label" for="playerName">نام بازیکن (اجباری)</label><input class="namebox" id="playerName" maxlength="35" required aria-required="true" autocomplete="name" placeholder="برای شروع، نامت را بنویس"></section>
-<section class="panel hidden" id="quizPage"><div class="quizhead"><span class="pill" id="quizTitle"></span><span class="pill" id="counter"></span></div><div class="progress"><div id="progressFill"></div></div><div class="qbox"><div class="qsmall">سؤال را حل کن و یکی از پاسخ‌ها را انتخاب کن</div><div class="qtext" id="qtext"></div></div><div class="answers" id="answers"></div><div class="nav"><button class="btn soft" id="prevBtn" onclick="move(-1)">پرسش قبلی</button><span class="hint" id="answerState">می‌توانی بین سؤال‌ها جابه‌جا شوی.</span><button class="btn primary" id="nextBtn" onclick="move(1)">پرسش بعدی</button></div><div class="actions" style="justify-content:flex-end"><button class="btn pink" id="finishBtn" onclick="finishQuiz()">پایان آزمون</button></div></section>
-<section class="panel hidden" id="resultPage"><div class="head"><div><span class="pill">کارنامه بازی</span><h2>آفرین که تلاش کردی!</h2></div><button class="btn pink" onclick="goHome()">خانه</button></div><div class="score"><span id="resultName">قهرمان ریاضی</span><strong id="percent">۰٪</strong><span>امتیاز تو</span></div><div class="stats" id="stats"></div><p id="message" style="text-align:center;line-height:2"></p><div class="actions"><button class="btn primary" onclick="retry()">آزمون شانسی تازه</button><button class="btn soft" onclick="goHome()">انتخاب بازی دیگر</button></div></section>
-<footer class="footer">بازی آموزشی چهار عمل اصلی ریاضی<br><strong>طراح: حیدر رسولی</strong></footer>
-</main>
+:root{--purple:#55c9c0;--pink:#ff8199;--yellow:#ffca59;--mint:#56cbb0;--blue:#65b9ed;--ink:#edf3ff;--bg:#172238;--white:#263650}
+*{box-sizing:border-box}
+body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 15%,#49304f 0,transparent 25%),radial-gradient(circle at 90% 35%,#174b50 0,transparent 28%),linear-gradient(135deg,#172238,#202d46 55%,#172b3b);min-height:100vh}
+button{font:inherit;cursor:pointer;border:0}
+header{background:linear-gradient(120deg,#245c70,#287f83);color:white;text-align:center;padding:22px 12px 48px;border-radius:0 0 35px 35px;position:relative;overflow:hidden}
+header h1{font-size:27px;margin:4px}header p{font-size:14px;margin:5px}
+.container{max-width:960px;margin:20px auto;padding:12px}
+.card{background:#263650;border-radius:25px;padding:23px;margin-bottom:18px;box-shadow:0 7px 25px #07111f55;border:1px solid #40516c}
+.hero{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+.robot{width:185px;flex-shrink:0}.robot svg{width:100%;height:auto;overflow:visible}
+.speech{flex:1;min-width:190px;background:#34445f;border:2px solid #52647e;border-radius:22px;padding:17px;line-height:2.1;color:#f2f5ff}
+.speech strong{color:#75e0d4;font-size:18px}
+.robot-wrap{animation:bob 3s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.spark{animation:twinkle 2s infinite alternate}@keyframes twinkle{to{opacity:.3;transform:scale(.8)}}
+h2{color:#78ddd2;margin-top:0;font-size:22px}h3{color:#a9c9f4}p{line-height:2}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.stat{border-radius:17px;padding:13px 5px;text-align:center;font-size:13px;font-weight:700}
+.stat:nth-child(1){background:#594a35;color:#ffe09a}.stat:nth-child(2){background:#245548;color:#9cf0c5}.stat:nth-child(3){background:#41406b;color:#d2c5ff}
+.stat span{display:block;font-size:26px}.stat b{font-size:18px}
+.progress{height:12px;background:#43516a;border-radius:20px;overflow:hidden;margin:14px 0 22px}
+.progress div{height:100%;width:0;background:linear-gradient(90deg,#56cbb0,#65b9ed);border-radius:20px;transition:.4s}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.lesson{background:#30415c;border:2px solid #465b78;border-radius:19px;padding:17px;text-align:right;transition:.2s;position:relative;overflow:hidden;color:var(--ink)}
+.lesson:hover{transform:translateY(-3px);border-color:#75d9d0}.lesson .emoji{font-size:32px;display:block}
+.lesson strong{display:block;margin:9px 0;color:#8ce4dc}.lesson small{color:#c0cce0;line-height:2}
+.lesson.done{background:#245044;border-color:#56c99b}.done-tag{color:#9af0c0;font-size:12px}
+button.primary{background:linear-gradient(120deg,#238d91,#3bb6a9);color:white;box-shadow:0 5px 12px #07111f55}
+button.secondary{background:#3b4c69;color:#bceee9}button.soft{background:#594a35;color:#ffe09a}
+button{padding:13px 18px;border-radius:14px;transition:.2s}
+button:hover:not(:disabled){filter:brightness(1.08);transform:translateY(-2px)}button:disabled{opacity:.65;cursor:default}
+.example{background:#33415e;border:1px solid #4b5b7a;border-radius:17px;padding:16px;margin:15px 0;line-height:2.1}
+.tip{background:#244d4b;border-right:5px solid #56cbb0;padding:14px;border-radius:13px;margin:15px 0;line-height:2;color:#d7fff2}
+.number{direction:ltr;text-align:center;font-size:30px;font-weight:900;color:#85ddd6;margin:17px 0}
+.math{direction:ltr;unicode-bidi:isolate;display:inline-block;font-size:23px;font-weight:bold}
+table{width:100%;border-collapse:collapse;text-align:center}td,th{border:1px solid #52617b;padding:11px}
+th{background:#3b4b6c;color:#c4d5ff}.lesson-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pill{background:#594a35;color:#ffe09a;border-radius:30px;padding:8px 13px;font-size:13px}
+.mascot-message{display:flex;align-items:center;gap:12px;padding:12px;background:#34445f;border-radius:16px;line-height:2;margin:16px 0}
+.mascot-message span:first-child{font-size:35px}
+.question{background:#34415f;border:2px solid #526284;border-radius:20px;text-align:center;padding:22px;margin:17px 0;font-size:19px;font-weight:700;line-height:2}.math-inline{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;max-width:100%;font-variant-numeric:lining-nums;}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.option{background:#35445e;border:2px solid #53627a;width:100%;padding:16px 8px;font-size:17px;color:#f0f4ff}
+.option:hover:not(:disabled){border-color:#78dcd3;background:#405875}
+.option.selected{background:#405875;border-color:#8ce4dc;color:#fff}.option:disabled{opacity:1;cursor:default}
+.feedback{display:none;padding:16px;border-radius:16px;margin-top:15px;line-height:2;color:#172238}
+.timer-track{background:#43516a;height:7px;border-radius:10px;overflow:hidden;margin-top:12px}
+.timer-fill{background:#f5b94e;height:100%;width:100%;transition:width .1s linear}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.actions button{flex:1}
+.hidden{display:none!important}.footer{background:#111b2d;color:white;text-align:center;padding:24px;border-radius:24px;line-height:2.2;margin-top:22px;border:1px solid #34435b}
+.footer strong{color:#ffdb85}.stars{font-size:30px;color:#f4b83f;letter-spacing:5px}
+.countdown{color:#8ce4dc;font-size:13px;margin-top:8px}
+.score-line{display:flex;align-items:center;justify-content:center;gap:9px;direction:rtl;white-space:nowrap}
+@media(max-width:550px){.grid{grid-template-columns:1fr}.options{grid-template-columns:1fr}.card{padding:17px}.robot{width:140px}header h1{font-size:23px}.stats{gap:6px}.stat{font-size:11px}}
+
+.student-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.student-form label{display:block;color:#c9d8ed;font-size:14px;margin-bottom:6px}
+.student-form input{width:100%;padding:13px;border-radius:12px;border:1px solid #61728d;background:#1e2c43;color:#fff;font:inherit}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.level-choice{background:#34445f;border:2px solid #53627a;color:#f2f5ff}
+.level-choice.selected{border-color:#78ddd2;background:#245b58;color:#fff}
+.question-nav{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+.question-nav button{min-width:42px;padding:9px;background:#34445f;color:#edf3ff;border:1px solid #62718a}
+.question-nav button.current{border:2px solid #ffe09a;background:#594a35}
+.question-nav button.answered{background:#245548;border-color:#56c99b}
+.quiz-controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.quiz-controls button{flex:1;min-width:120px}
+.question-navigation{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.question-navigation button{flex:1;min-width:120px}
+.question-navigation button:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.report-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:16px 0}
+.report-item{background:#34445f;border-radius:13px;padding:12px}
+.report-item strong{display:block;color:#8ce4dc;font-size:20px;margin-top:4px}
+.history-card{background:#30415c;border:1px solid #52647e;border-radius:14px;padding:13px;margin:10px 0;line-height:2}
+@media(max-width:550px){.student-form,.levels,.report-grid{grid-template-columns:1fr}.quiz-controls button{min-width:100%}}
+
+</style>
+</head>
+<body>
+<header><div style="font-size:30px">🌈 ✨ 🌈</div><h1>شهر رنگارنگ اعشار</h1><p>با اعشارک یاد بگیر و قهرمان ریاضی شو!</p></header>
+<div class="container">
+<section class="card" id="home">
+ <div class="hero">
+  <div class="robot robot-wrap"><svg viewBox="0 0 220 245" xmlns="http://www.w3.org/2000/svg">
+   <defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b88f5"/><stop offset="1" stop-color="#6656c8"/></linearGradient><linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dff6ff"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbb75"/><stop offset="1" stop-color="#ff829a"/></linearGradient></defs>
+   <ellipse cx="110" cy="231" rx="72" ry="10" fill="#9e91c733"/><path d="M110 33V17" stroke="#7764d9" stroke-width="7" stroke-linecap="round"/><circle cx="110" cy="12" r="10" fill="#ffd15c"/><circle cx="106" cy="9" r="3" fill="white"/>
+   <rect x="26" y="88" width="27" height="53" rx="13" fill="#7563d8"/><rect x="167" y="88" width="27" height="53" rx="13" fill="#7563d8"/><circle cx="39" cy="115" r="6" fill="#ffe28b"/><circle cx="181" cy="115" r="6" fill="#ffe28b"/>
+   <rect x="48" y="47" width="124" height="145" rx="43" fill="url(#body)"/><rect x="57" y="57" width="106" height="119" rx="36" fill="url(#face)"/>
+   <ellipse cx="86" cy="107" rx="15" ry="19" fill="#37456e"/><ellipse cx="134" cy="107" rx="15" ry="19" fill="#37456e"/><circle cx="91" cy="100" r="6" fill="white"/><circle cx="139" cy="100" r="6" fill="white"/>
+   <circle cx="82" cy="114" r="3" fill="#a9c7ff"/><circle cx="130" cy="114" r="3" fill="#a9c7ff"/><ellipse cx="67" cy="130" rx="11" ry="6" fill="#ffabb8" opacity=".7"/><ellipse cx="153" cy="130" rx="11" ry="6" fill="#ffabb8" opacity=".7"/>
+   <path d="M88 137 Q110 158 132 137" fill="none" stroke="#f07c9b" stroke-width="5" stroke-linecap="round"/><path d="M60 162 Q110 144 160 162 L168 193 Q110 215 52 193Z" fill="url(#shirt)"/><text x="110" y="186" text-anchor="middle" font-size="18" font-weight="bold" fill="white">۰٫۵</text>
+   <path d="M53 165 Q24 155 21 183" fill="none" stroke="#7966dc" stroke-width="14" stroke-linecap="round"/><path d="M167 165 Q196 155 199 183" fill="none" stroke="#7966dc" stroke-width="14" stroke-linecap="round"/><circle cx="21" cy="186" r="11" fill="#ffd16a"/><circle cx="199" cy="186" r="11" fill="#ffd16a"/>
+   <rect x="73" y="193" width="24" height="31" rx="10" fill="#6655c8"/><rect x="123" y="193" width="24" height="31" rx="10" fill="#6655c8"/><ellipse cx="83" cy="223" rx="20" ry="9" fill="#ff9b89"/><ellipse cx="137" cy="223" rx="20" ry="9" fill="#ff9b89"/>
+   <path class="spark" d="M24 40L29 52L42 57L29 62L24 75L19 62L6 57L19 52Z" fill="#ffc956"/><path class="spark" d="M191 35L195 44L205 48L195 52L191 62L187 52L177 48L187 44Z" fill="#55d1b0"/>
+  </svg></div>
+  <div class="speech"><strong>سلام قهرمان کوچولو! 👋</strong><br>من اعشارک هستم! 🤖<br>بیا با هم درس بخونیم، بازی کنیم و کلی ستاره جمع کنیم!<br><span style="color:#8bdbd4">من همیشه پیشرفتت رو به خاطر می‌سپارم! 💜</span></div>
+ </div>
+ <div class="stats"><div class="stat"><span>⭐</span>امتیاز<br><b id="score">۰</b></div><div class="stat"><span>🏆</span>درس‌ها<br><b id="completed">۰</b></div><div class="stat"><span>🎖️</span>نشان‌ها<br><b id="medals">۰</b></div></div>
+ <h2>🗺️ مسیر ماجراجویی</h2><p>یک درس انتخاب کن و وارد دنیای اعشار شو!</p><div class="progress"><div id="bar"></div></div>
+ <div class="grid" id="lessonList"></div><div class="tip">💡 اعشارک می‌گوید: هر درس را با دقت یاد بگیر و بعد تمرین‌هایش را حل کن!</div>
+</section>
+<section class="card hidden" id="lessonPage">
+ <div class="lesson-head"><span class="pill" id="lessonNumber"></span><button class="secondary" onclick="goHome()">🏠 خانه</button></div>
+ <h2 id="lessonTitle"></h2><div class="mascot-message"><span>🤖</span><span id="mascotMessage"></span></div><div id="lessonContent"></div>
+ <div class="actions"><button class="primary" onclick="startQuiz()">شروع تمرین 🎯</button></div>
+</section>
+
+<section class="card hidden" id="setupPage">
+ <div class="lesson-head"><span class="pill">آماده‌سازی آزمون</span><button class="secondary" onclick="openLesson(current)">بازگشت به درس</button></div>
+ <h2>🌟 قبل از شروع، خودت را معرفی کن</h2>
+ <div class="student-form">
+  <div><label for="firstName">نام</label><input id="firstName" autocomplete="given-name" placeholder="نام دانش‌آموز"></div>
+  <div><label for="lastName">نام خانوادگی</label><input id="lastName" autocomplete="family-name" placeholder="نام خانوادگی"></div>
+ </div>
+ <h3>🎯 سطح آزمون را انتخاب کن</h3>
+ <div class="levels">
+  <button class="level-choice" data-level="easy" onclick="chooseLevel('easy')">🌱 ساده</button>
+  <button class="level-choice selected" data-level="medium" onclick="chooseLevel('medium')">🌼 متوسط</button>
+  <button class="level-choice" data-level="hard" onclick="chooseLevel('hard')">🔥 سخت</button>
+ </div>
+ <div class="tip">می‌توانی با دکمه‌های سؤال قبلی و سؤال بعدی بین پرسش‌ها جابه‌جا شوی و پاسخ‌هایت را تغییر بدهی. نتیجه در پایان آزمون نمایش داده می‌شود.</div>
+ <div class="actions"><button class="primary" onclick="beginAssessment()">شروع آزمون 🚀</button></div>
+</section>
+<section class="card hidden" id="quizPage">
+ <div class="lesson-head"><span class="pill" id="quizNumber"></span><span class="pill" id="quizLevelLabel"></span></div>
+ <div class="mascot-message"><span>🤖</span><span>با دکمه‌های پایین می‌توانی بین سؤال‌ها عقب و جلو بروی. پاسخ‌ها ذخیره می‌شوند و هر زمان خواستی می‌توانی آن‌ها را تغییر بدهی.</span></div>
+ <div class="progress"><div id="quizProgress"></div></div>
+ <div class="question" id="question"></div>
+ <div class="options" id="options"></div>
+ <div class="countdown hidden" id="countdown" aria-live="polite"></div>
+ <div class="quiz-controls">
+  <button type="button" class="secondary" id="previousQuestion" onclick="previousQuestion()">⬅️ سؤال قبلی</button>
+  <button type="button" class="primary" id="nextQuestion" onclick="nextQuestion()">سؤال بعدی ➡️</button>
+  <button type="button" class="primary hidden" id="finishQuiz" onclick="submitAssessment()">پایان آزمون 🏁</button>
+ </div>
+</section>
+<section class="card hidden" id="resultPage">
+ <div style="text-align:center">
+  <div style="font-size:75px">🏆</div><h2>کارنامه‌ی تو</h2>
+  <div class="stars" id="stars"></div><h3 id="resultTitle"></h3><p id="resultText"></p>
+ </div>
+ <div class="report-grid" id="reportGrid"></div>
+ <div class="example" id="encouragement"></div>
+ <h3>📚 کارنامه‌های قبلی</h3><div id="reportHistory"></div>
+ <div class="actions"><button class="secondary" onclick="goHome()">خانه 🏠</button><button class="primary" onclick="openLesson(current)">مرور درس 📚</button></div>
+</section>
+<footer class="footer">🌈 شهر رنگارنگ اعشار<br><strong>طراح:</strong> نیما رهبری<br><small>یادگیری با شادی، تمرین با انگیزه ❤️</small></footer>
+</div>
 <script>
-const info={
- add:{title:'جمع',symbol:'＋',lesson:`<h3>جمع یعنی چه؟</h3><p>وقتی دو یا چند مقدار را با هم ترکیب می‌کنیم، از جمع استفاده می‌کنیم. علامت جمع <b>+</b> است.</p><div class="example"><b>مثال:</b><div class="bigmath">۲۷ + ۱۵ = ۴۲</div>اول یکان‌ها را جمع می‌کنیم: ۷ + ۵ = ۱۲. دو تا ده‌تایی را به ستون دهگان می‌بریم؛ سپس دهگان‌ها را جمع می‌کنیم.</div><p><b>نکته:</b> عددها را زیر هم و بر اساس یکان، دهگان و صدگان مرتب بنویس.</p>`},
- sub:{title:'تفریق',symbol:'−',lesson:`<h3>تفریق یعنی چه؟</h3><p>وقتی می‌خواهیم بدانیم چیزی چقدر کم شده یا اختلاف دو مقدار چقدر است، تفریق می‌کنیم. علامت آن <b>−</b> است.</p><div class="example"><b>مثال:</b><div class="bigmath">۵۲ − ۲۸ = ۲۴</div>از ۲ نمی‌توان ۸ کم کرد؛ یک ده‌تایی قرض می‌گیریم تا ۱۲ − ۸ = ۴ شود. سپس ۴ − ۲ = ۲.</div><p><b>نکته:</b> در تفریق، عدد بزرگ‌تر را بالا بنویس و رقم‌ها را مرتب کن.</p>`},
- mul:{title:'ضرب',symbol:'×',lesson:`<h3>ضرب یعنی جمع تکراری</h3><p>اگر چند گروه مساوی داشته باشیم، می‌توانیم به‌جای جمع کردن چندباره از ضرب استفاده کنیم. علامت ضرب <b>×</b> است.</p><div class="example"><b>مثال:</b><div class="bigmath">۴ × ۶ = ۲۴</div>یعنی ۴ گروه ۶تایی؛ پس ۶ + ۶ + ۶ + ۶ برابر ۲۴ می‌شود.</div><p><b>نکته:</b> جابه‌جایی جای دو عدد در ضرب، حاصل را تغییر نمی‌دهد؛ ۴ × ۶ با ۶ × ۴ برابر است.</p>`},
- div:{title:'تقسیم',symbol:'÷',lesson:`<h3>تقسیم یعنی پخش کردن مساوی</h3><p>وقتی می‌خواهیم چیزی را به گروه‌های مساوی تقسیم کنیم، از تقسیم استفاده می‌کنیم. علامت آن <b>÷</b> است.</p><div class="example"><b>مثال:</b><div class="bigmath">۲۴ ÷ ۶ = ۴</div>اگر ۲۴ شکلات را بین ۶ نفر به‌طور مساوی پخش کنیم، به هر نفر ۴ شکلات می‌رسد.</div><p><b>نکته:</b> برای بررسی تقسیم می‌توان خارج‌قسمت را در مقسوم‌علیه ضرب کرد؛ اگر حاصل برابر مقسوم شد، پاسخ درست است.</p>`}
-};
-// ساخت تمرین‌های متناسب با سطح انتخاب‌شده؛ پرسش‌ها در هر آزمون شانسی و بدون تکرارند.
-function makePool(op,level){
- const pool=[],seen=new Set();
- const add=(x,y)=>{let ans,sign;if(op==='add'){ans=x+y;sign='+'}else if(op==='sub'){if(x<y)[x,y]=[y,x];ans=x-y;sign='−'}else if(op==='mul'){ans=x*y;sign='×'}else{ans=x/y; sign='÷';}
-  let q=op==='div'?`${toFa(x)} ÷ ${toFa(y)} = ؟`:`${toFa(x)} ${sign} ${toFa(y)} = ؟`;
-  if(!seen.has(q)){seen.add(q);pool.push({q,ans});}
- };
- if(op==='add'||op==='sub'){
-  let ranges=level==='easy'?[1,20]:level==='medium'?[10,99]:[100,999];
-  for(let i=0;i<80&&pool.length<30;i++){let x=ranges[0]+((i*17+3)%(ranges[1]-ranges[0]+1));let y=ranges[0]+((i*11+7)%(ranges[1]-ranges[0]+1));add(x,y)}
- }else if(op==='mul'){
-  let pairs=level==='easy'?[2,10,2,10]:level==='medium'?[6,15,3,12]:[12,30,11,25];
-  for(let x=pairs[0];x<=pairs[1]&&pool.length<30;x++) for(let y=pairs[2];y<=pairs[3]&&pool.length<30;y++) { if(level!=='medium' && x>y) continue; add(x,y); }
- }else{
-  let ranges=level==='easy'?[2,5,2,10]:level==='medium'?[3,12,3,15]:[6,20,6,25];
-  for(let i=0;i<120&&pool.length<30;i++){let divisor=ranges[0]+((i*7+1)%(ranges[1]-ranges[0]+1));let quotient=ranges[2]+((i*11+2)%(ranges[3]-ranges[2]+1));add(divisor*quotient,divisor)}
- }
- return pool;
-}
-let current='add',currentLevel='easy',questions=[],answers={},index=0,player='';
-const ids=['home','lessonPage','setupPage','quizPage','resultPage'];function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'});}
-function openLesson(op){current=op;document.getElementById('lessonPill').textContent=info[op].symbol+' بازی '+info[op].title;document.getElementById('lessonTitle').textContent='یاد بگیریم: '+info[op].title;document.getElementById('lessonContent').innerHTML=info[op].lesson.replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);show('lessonPage');}
-function goHome(){show('home')}function showSetup(){show('setupPage')}function backLesson(){show('lessonPage')}
-function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
-function makeOptions(correct,seed){let set=new Set([correct]);let deltas=[1,-1,2,-2,3,-3,5,-5,10,-10,4,-4,6,-6];for(let d of shuffle(deltas)){if(set.size===4)break;let n=correct+d;if(n>=0)set.add(n)}let vals=shuffle([...set]);return {vals,correctIndex:vals.indexOf(correct)}}
-function startQuiz(level){const nameInput=document.getElementById('playerName');player=nameInput.value.trim();if(!player){nameInput.setCustomValidity('برای شروع آزمون، وارد کردن نام الزامی است.');nameInput.reportValidity();nameInput.focus();return;}nameInput.setCustomValidity('');currentLevel=level;questions=shuffle(makePool(current,level)).slice(0,10).map((item,i)=>({...item,...makeOptions(item.ans,i)}));answers={};index=0;let levelName={easy:'آسان',medium:'متوسط',hard:'پیشرفته'}[level];document.getElementById('quizTitle').textContent='آزمون '+info[current].title+' | سطح '+levelName;show('quizPage');renderQuestion();}
-function renderQuestion(){let q=questions[index];document.getElementById('counter').textContent=`پرسش ${toFa(index+1)} از ۱۰`;document.getElementById('progressFill').style.width=((index+1)/10*100)+'%';document.getElementById('qtext').textContent=q.q;document.getElementById('qtext').dir='ltr';let host=document.getElementById('answers');host.innerHTML='';q.vals.forEach((v,i)=>{let b=document.createElement('button');b.className='answer'+(answers[index]===i?' chosen':'');b.textContent=toFa(v);b.onclick=()=>{answers[index]=i;renderQuestion()};host.appendChild(b)});document.getElementById('prevBtn').disabled=index===0;document.getElementById('nextBtn').textContent=index===9?'نمایش نتیجه':'پرسش بعدی';document.getElementById('answerState').textContent=answers[index]===undefined?'هنوز پاسخی انتخاب نکرده‌ای.':'پاسخت ثبت شد؛ هر زمان خواستی می‌توانی تغییرش بدهی.';}
-function toFa(n){return String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d])}
-function move(d){if(index===9&&d>0){finishQuiz();return}index=Math.max(0,Math.min(9,index+d));renderQuestion()}
-function finishQuiz(){let correct=questions.reduce((s,q,i)=>s+(answers[i]!==undefined&&q.vals[answers[i]]===q.ans?1:0),0);let wrong=Object.keys(answers).length-correct,blank=10-Object.keys(answers).length;let percent=correct*10;document.getElementById('resultName').textContent=player?`آفرین ${player}!`:'قهرمان ریاضی!';document.getElementById('percent').textContent=toFa(percent)+'٪';document.getElementById('stats').innerHTML=[['پاسخ درست',correct],['پاسخ نادرست',wrong],['بی‌پاسخ',blank]].map(([k,v])=>`<div class="stat">${k}<strong>${toFa(v)}</strong></div>`).join('');document.getElementById('message').textContent=correct>=8?'فوق‌العاده بود! تو یک ستاره ریاضی هستی! 🌟':correct>=5?'آفرین! با کمی تمرین بهتر هم می‌شوی. 💪':'تلاش خوبی بود؛ دوباره بازی کن و پیشرفتت را ببین! 🌱';show('resultPage')}
-function retry(){showSetup()}
-</script></body></html>
+const lessons=[
+{title:"آشنایی با اعداد اعشاری",icon:"🔢",desc:"اعشار چیست و ممیز کجاست؟",message:"اول باید بفهمیم اعشار یعنی چه!",content:`<h3>عدد اعشاری چیست؟</h3><p>گاهی برای نشان دادن یک مقدار، عدد صحیح کافی نیست. مثلاً یک کیک را به ۱۰ قسمت مساوی تقسیم می‌کنیم.</p><div class="example"><div class="number">۰٫۳</div>اگر ۳ قسمت از ۱۰ قسمت را برداریم، سه دهم داریم.</div><h3>با تصویر یاد بگیریم 👀</h3><p>سه قسمت از ده قسمت رنگی شده است.</p><div id="tenths" style="display:flex;justify-content:center;gap:5px;flex-wrap:wrap"></div><div class="tip">۳ قسمت از ۱۰ قسمت یعنی ۰٫۳</div><h3>ممیز چیست؟</h3><p>علامت «٫» قسمت صحیح را از قسمت اعشاری جدا می‌کند.</p><div class="number">۲٫۵</div>۲ واحد کامل و ۵ دهم.`},
+{title:"دهم و صدم",icon:"🧩",desc:"شناخت ارزش مکانی رقم‌ها",message:"حالا جایگاه رقم‌ها را کشف کنیم!",content:`<h3>اولین رقم بعد از ممیز</h3><p>اولین رقم بعد از ممیز، دهم نام دارد.</p><div class="number">۰٫۴</div>چهار دهم.<h3>دومین رقم بعد از ممیز</h3><p>دومین رقم بعد از ممیز، صدم نام دارد.</p><div class="number">۰٫۴۵</div>چهل و پنج صدم.<table><tr><th>عدد</th><th>خواندن</th></tr><tr><td>۰٫۱</td><td>یک دهم</td></tr><tr><td>۰٫۳</td><td>سه دهم</td></tr><tr><td>۰٫۲۵</td><td>بیست و پنج صدم</td></tr><tr><td>۰٫۷۸</td><td>هفتاد و هشت صدم</td></tr></table><h3>ارزش مکانی</h3><div class="example"><div class="number">۳۲٫۴۵</div><table><tr><th>دهگان</th><th>یکان</th><th>دهم</th><th>صدم</th></tr><tr><td>۳</td><td>۲</td><td>۴</td><td>۵</td></tr></table></div><div class="tip">اولین رقم بعد از ممیز دهم و دومین رقم صدم است.</div>`},
+{title:"مقایسه اعداد اعشاری",icon:"⚖️",desc:"بزرگ‌تر، کوچک‌تر یا مساوی",message:"بیا ببینیم کدام عدد بزرگ‌تر است!",content:`<h3>چطور دو عدد اعشاری را مقایسه کنیم؟</h3><p>ابتدا قسمت صحیح را مقایسه می‌کنیم. اگر برابر بود، به سراغ دهم و سپس صدم می‌رویم.</p><div class="example"><div class="number">۰٫۸ > ۰٫۳</div>هشت دهم از سه دهم بزرگ‌تر است.</div><div class="example"><div class="number">۰٫۴۵ > ۰٫۳۹</div>چون ۴ دهم از ۳ دهم بزرگ‌تر است.</div><table><tr><th>علامت</th><th>معنی</th></tr><tr><td>></td><td>بزرگ‌تر</td></tr><tr><td><</td><td>کوچک‌تر</td></tr><tr><td>=</td><td>مساوی</td></tr></table><div class="tip">۰٫۵ = ۰٫۵۰؛ صفر انتهایی مقدار عدد را تغییر نمی‌دهد.</div>`},
+{title:"جمع اعداد اعشاری",icon:"➕",desc:"جمع کردن با ممیز",message:"حالا جمع کردن را یاد می‌گیریم!",content:`<h3>قانون مهم جمع اعشاری</h3><p>ممیزها باید دقیقاً زیر یکدیگر قرار بگیرند.</p><div class="example"><div class="number">۰٫۲ + ۰٫۳ = ۰٫۵</div>دو دهم به علاوه سه دهم می‌شود پنج دهم.</div><h3>جمع ستونی</h3><div class="example" style="text-align:center"><div class="math">۰٫۲۵</div><br><div class="math">+ ۰٫۳۲</div><hr><div class="math">۰٫۵۷</div></div><p>از راست به چپ جمع می‌کنیم و ممیز را در جای خود قرار می‌دهیم.</p><div class="example"><div class="number">۰٫۷ + ۰٫۶ = ۱٫۳</div>هفت دهم به علاوه شش دهم برابر سیزده دهم است.</div><div class="tip">رقم‌های هم‌ارزش را زیر یکدیگر بنویس.</div>`},
+{title:"تفریق اعداد اعشاری",icon:"➖",desc:"کم کردن با ممیز",message:"تفریق هم خیلی راحت است!",content:`<h3>قانون مهم تفریق</h3><p>در تفریق هم باید ممیزها دقیقاً زیر یکدیگر باشند.</p><div class="example"><div class="number">۰٫۸ − ۰٫۳ = ۰٫۵</div>هشت دهم منهای سه دهم برابر پنج دهم است.</div><h3>تفریق ستونی</h3><div class="example" style="text-align:center"><div class="math">۰٫۷۵</div><br><div class="math">− ۰٫۲۳</div><hr><div class="math">۰٫۵۲</div></div><h3>وقتی تعداد رقم‌ها برابر نیست</h3><p>می‌توانیم به انتهای قسمت اعشاری صفر اضافه کنیم.</p><div class="number">۰٫۷۰ − ۰٫۲۵ = ۰٫۴۵</div><div class="tip">۰٫۷ و ۰٫۷۰ با هم برابر هستند.</div>`},
+{title:"آزمون بزرگ اعشار",icon:"🏆",desc:"آزمون نهایی تمام آموخته‌ها",message:"وقت قهرمانی رسیده! آماده‌ای؟",content:`<h3>تبریک! 🎉</h3><p>تو درس‌های اصلی اعشار را یاد گرفتی.</p><div class="example"><p>🔹 شناخت عدد اعشاری</p><p>🔹 دهم و صدم</p><p>🔹 مقایسه اعداد</p><p>🔹 جمع اعداد اعشاری</p><p>🔹 تفریق اعداد اعشاری</p></div><p>حالا در آزمون نهایی شرکت کن و مهارت خودت را نشان بده!</p>`}
+];
+const quizzes=[
+[
+["عدد ۰٫۶ چگونه خوانده می‌شود؟",["شش دهم","شش صدم","شش یکان","شش دهگان"],0,"اولین رقم بعد از ممیز دهم است؛ پس ۰٫۶ یعنی شش دهم."],
+["در عدد ۲٫۴، رقم ۴ چه ارزشی دارد؟",["یکان","دهم","صدم","دهگان"],1,"رقم ۴ اولین رقم بعد از ممیز است."],
+["عدد سه دهم کدام است؟",["۰٫۰۳","۰٫۳","۳٫۰","۰٫۳۰"],1,"سه دهم را ۰٫۳ می‌نویسیم."],
+["ممیز چه کاری انجام می‌دهد؟",["عدد را حذف می‌کند","عددها را جمع می‌کند","قسمت صحیح و اعشاری را جدا می‌کند","عدد را بزرگ می‌کند"],2,"ممیز قسمت صحیح را از قسمت اعشاری جدا می‌کند."],
+["عدد ۱٫۵ یعنی چه؟",["۱ صحیح و ۵ دهم","۱۵ صحیح","۵ صدم","۱ صدم"],0,"۱٫۵ یعنی یک واحد کامل و پنج دهم."],
+["کدام عدد اعشاری است؟",["۱۲","۸","۳٫۲","۲۰"],2,"عدد ۳٫۲ دارای ممیز است."],
+["کدام عدد نشان‌دهنده دو دهم است؟",["۰٫۰۲","۰٫۲","۲٫۰","۰٫۲۰۰"],1,"دو دهم برابر ۰٫۲ است."],
+["در عدد ۵٫۷، کدام بخش قسمت صحیح است؟",["۷","۵","۵۷","۰"],1,"عدد سمت چپ ممیز قسمت صحیح است."],
+["عدد ۰٫۹ یعنی چند قسمت از ده قسمت؟",["۱","۳","۹","۱۰"],2,"۹ دهم یعنی ۹ قسمت از ۱۰ قسمت مساوی."],
+["کدام عدد بین ۱ و ۲ قرار دارد؟",["۰٫۸","۱٫۶","۲٫۴","۳٫۱"],1,"۱٫۶ از ۱ بزرگ‌تر و از ۲ کوچک‌تر است."],
+["عدد چهار و دو دهم چگونه نوشته می‌شود؟",["۴٫۰۲","۴٫۲","۰٫۴۲","۴۲"],1,"چهار و دو دهم برابر ۴٫۲ است."],
+["در عدد ۷٫۱، رقم ۱ در کدام سمت ممیز است؟",["سمت چپ","سمت راست","قبل از ۷","وجود ندارد"],1,"رقم اعشاری در سمت راست ممیز قرار می‌گیرد."],
+["کدام عدد از یک واحد کمتر است؟",["۱٫۲","۲٫۰","۰٫۹","۳٫۱"],2,"۰٫۹ نه دهم و کمتر از یک است."],
+["عدد ۰٫۱ را چگونه می‌خوانیم؟",["یک صدم","یک دهم","ده یکان","یک هزارم"],1,"اولین جایگاه بع
